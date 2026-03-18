@@ -1,0 +1,49 @@
+name: aerial_quiz_app
+description: Development of an App-Based Interactive Learning Simulator for Enhancing  Airborne Weather Radar Interpretation and Troubleshooting Skills among BSAET Students.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # Local database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # HTTP
+  dio: ^5.4.3+1
+
+  # Local storage (simple key-value)
+  shared_preferences: ^2.2.3
+
+  # UI utilities
+  gap: ^3.0.1
+  cached_network_image: ^3.3.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.10+1
+
+  # Utilities
+  intl: ^0.19.0
+  equatable: ^2.0.5
+  logger: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
